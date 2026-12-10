@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#f6efe2"/>
+  <rect x="20" y="20" width="760" height="460" fill="none" stroke="#6b4423" stroke-width="1.5"/>
+
+  <!-- Línea de horizonte -->
+  <line x1="30" y1="250" x2="770" y2="250" stroke="#92400e" stroke-width="1.2" stroke-dasharray="8 4"/>
+  <text x="42" y="242" font-family="monospace" font-size="11" fill="#92400e">LÍNEA DE HORIZONTE (LH)</text>
+
+  <!-- Rayos de perspectiva hacia punto de fuga F (400, 250) -->
+  <g stroke="#b45309" stroke-width="0.9" opacity="0.55">
+    <line x1="400" y1="250" x2="30" y2="470"/>
+    <line x1="400" y1="250" x2="140" y2="470"/>
+    <line x1="400" y1="250" x2="270" y2="470"/>
+    <line x1="400" y1="250" x2="400" y2="470"/>
+    <line x1="400" y1="250" x2="530" y2="470"/>
+    <line x1="400" y1="250" x2="660" y2="470"/>
+    <line x1="400" y1="250" x2="770" y2="470"/>
+
+    <line x1="400" y1="250" x2="40" y2="40"/>
+    <line x1="400" y1="250" x2="760" y2="40"/>
+    <line x1="400" y1="250" x2="40" y2="120"/>
+    <line x1="400" y1="250" x2="760" y2="120"/>
+  </g>
+
+  <!-- Pavimento reticular en perspectiva -->
+  <g stroke="#78350f" stroke-width="1">
+    <line x1="120" y1="420" x2="680" y2="420"/>
+    <line x1="190" y1="375" x2="610" y2="375"/>
+    <line x1="250" y1="340" x2="550" y2="340"/>
+    <line x1="295" y1="312" x2="505" y2="312"/>
+    <line x1="330" y1="290" x2="470" y2="290"/>
+  </g>
+
+  <!-- Columnata y arcos renacentistas en perspectiva -->
+  <g fill="none" stroke="#451a03" stroke-width="2">
+    <!-- Plano frontal izquierdo y derecho -->
+    <rect x="85" y="95" width="22" height="330" fill="#ebd9be"/>
+    <rect x="693" y="95" width="22" height="330" fill="#ebd9be"/>
+    <!-- Segundo plano -->
+    <rect x="195" y="145" width="16" height="230" fill="#ebd9be"/>
+    <rect x="589" y="145" width="16" height="230" fill="#ebd9be"/>
+    <!-- Tercer plano -->
+    <rect x="275" y="182" width="11" height="156" fill="#ebd9be"/>
+    <rect x="514" y="182" width="11" height="156" fill="#ebd9be"/>
+
+    <!-- Arcos de medio punto -->
+    <path d="M 107 175 Q 151 115 195 175"/>
+    <path d="M 211 195 Q 243 152 275 195"/>
+    <path d="M 693 175 Q 649 115 605 175"/>
+    <path d="M 589 195 Q 557 152 525 195"/>
+    <!-- Arco central lejano -->
+    <rect x="335" y="210" width="130" height="80" stroke-width="1.5"/>
+    <path d="M 355 290 L 355 245 A 45 45 0 0 1 445 245 L 445 290" fill="#efe3cf"/>
+  </g>
+
+  <!-- Punto de fuga destacado -->
+  <circle cx="400" cy="250" r="6" fill="#1d4ed8"/>
+  <circle cx="400" cy="250" r="14" fill="none" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="415" y="242" font-family="monospace" font-size="12" font-weight="bold" fill="#1d4ed8">PUNTO DE FUGA (F)</text>
+
+  <text x="40" y="462" font-family="monospace" font-size="12" font-weight="bold" fill="#451a03">ESTUDIO DE PERSPECTIVA CÓNICA CENTRAL — RENACIMIENTO (SIGLO XV)</text>
+</svg>

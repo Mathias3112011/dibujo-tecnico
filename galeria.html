@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería de Láminas — Dibujo Técnico</title>
+  <meta name="description" content="Galería filtrable de láminas de dibujo técnico: vistas diédricas, perspectiva isométrica, planos arquitectónicos y cortes mecánicos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="3 20 21 20 3 4 3 20"/>
+            <polygon points="7 16 13 16 7 10 7 16"/>
+          </svg>
+        </span>
+        <span>DibujoTécnico</span>
+        <span class="brand-tag">ISO 128</span>
+      </a>
+
+      <nav aria-label="Menú principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="galeria.html" class="active">Galería</a></li>
+          <li><a href="historia.html">Historia del Arte</a></li>
+          <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Cambiar a modo Blueprint">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <path d="M3 9h18M9 21V9"/>
+          </svg>
+          <span class="theme-label">Blueprint</span>
+        </button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Abrir menú">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Galería</span>
+        </div>
+        <span class="tech-eyebrow">01 // Archivo Técnico Visual</span>
+        <h1>Galería de Láminas y Planos</h1>
+        <p>
+          Filtra por sistema de representación y haz clic en cualquier lámina para inspeccionarla en detalle junto con su ficha técnica normalizada.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-group" role="group" aria-label="Filtrar láminas por categoría">
+            <button class="pill-btn active" type="button" data-filter="todos">Todos</button>
+            <button class="pill-btn" type="button" data-filter="diedrico">Vistas Diédricas</button>
+            <button class="pill-btn" type="button" data-filter="isometrico">Perspectiva Isométrica</button>
+            <button class="pill-btn" type="button" data-filter="arquitectura">Planos Arquitectónicos</button>
+            <button class="pill-btn" type="button" data-filter="mecanico">Piezas Mecánicas / Cortes</button>
+          </div>
+          <span id="galleryCount" class="gallery-count">Mostrando 6 de 6 láminas</span>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Lámina 1 -->
+          <article class="tech-card plate-card"
+            data-category="diedrico"
+            data-label="Vistas Diédricas"
+            data-title="Soporte en L — Proyección Ortogonal"
+            data-desc="Representación en alzado, planta y perfil de un soporte mecanizado con nervio de refuerzo y taladros pasantes. Incluye líneas de eje y acotación métrica en milímetros."
+            data-system="Sistema Diédrico (ISO-E)"
+            data-scale="1:1 (mm)"
+            data-norm="ISO 128 / ISO 129"
+            data-tools="AutoCAD / Tablero A3">
+            <div class="plate-thumb">
+              <img src="assets/img/gal-diedrico-soporte.jpg" alt="Vistas diédricas ortogonales de un soporte en L con cotas métricas" />
+              <span class="plate-badge">Vistas Diédricas</span>
+            </div>
+            <div class="plate-body">
+              <h3>Soporte en L — Vistas Diédricas</h3>
+              <p>Alzado, planta y perfil con líneas de centro, taladros Ø20 y cajetín técnico inferior.</p>
+              <div class="plate-meta">
+                <span>ESC. 1:1 // ISO 128</span>
+                <button class="pill-btn" type="button" data-open-plate>Ver ficha</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Lámina 2 -->
+          <article class="tech-card plate-card"
+            data-category="isometrico"
+            data-label="Perspectiva Isométrica"
+            data-title="Cuerpo de Válvula Bridada (Corte 3D)"
+            data-desc="Perspectiva isométrica con corte parcial para revelar cámaras internas de flujo, asientos de sellado y ejes de simetría en bridas."
+            data-system="Axonometría Isométrica (120°)"
+            data-scale="1:2 (mm)"
+            data-norm="ISO 5456-3"
+            data-tools="SolidWorks / Inventor">
+            <div class="plate-thumb">
+              <img src="assets/img/gal-isometrico-valvula.jpg" alt="Dibujo técnico isométrico con corte parcial de una válvula industrial bridada" />
+              <span class="plate-badge">Perspectiva Isométrica</span>
+            </div>
+            <div class="plate-body">
+              <h3>Cuerpo de Válvula Bridada</h3>
+              <p>Sección isométrica al cuarto que muestra la geometría interior y ejes de pernos.</p>
+              <div class="plate-meta">
+                <span>ESC. 1:2 // ISO 5456</span>
+                <button class="pill-btn" type="button" data-open-plate>Ver ficha</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Lámina 3 -->
+          <article class="tech-card plate-card"
+            data-category="arquitectura"
+            data-label="Planos Arquitectónicos"
+            data-title="Planta Arquitectónica — Vivienda Minimalista"
+            data-desc="Plano de distribución en planta con espesores de muro, arcos de abatimiento de puertas, ejes estructurales A–D / 1–3, cota acumulada y orientación Norte."
+            data-system="Proyección Horizontal (Planta)"
+            data-scale="1:50 (m)"
+            data-norm="ISO 128 / CTE"
+            data-tools="AutoCAD / Revit">
+            <div class="plate-thumb">
+              <img src="assets/img/gal-plano-casa.jpg" alt="Plano arquitectónico de vivienda minimalista con cotas y ejes estructurales" />
+              <span class="plate-badge">Planos Arquitectónicos</span>
+            </div>
+            <div class="plate-body">
+              <h3>Planta de Vivienda Minimalista</h3>
+              <p>Distribución espacial con ejes estructurales, simbología de carpintería y escala gráfica.</p>
+              <div class="plate-meta">
+                <span>ESC. 1:50 // A1</span>
+                <button class="pill-btn" type="button" data-open-plate>Ver ficha</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Lámina 4 -->
+          <article class="tech-card plate-card"
+            data-category="mecanico"
+            data-label="Piezas Mecánicas / Cortes"
+            data-title="Engranaje Recto y Eje Escalonado (Sección A-A)"
+            data-desc="Conjunto mecánico con plano de corte longitudinal A-A, rayado convencional a 45°, detalle de chavetero y tolerancias de ajuste H7 / JS9."
+            data-system="Corte Total + Vista Frontal"
+            data-scale="1:1 (mm)"
+            data-norm="ISO 128-40 / ISO 286"
+            data-tools="CATIA / SolidWorks">
+            <div class="plate-thumb">
+              <img src="assets/img/gal-corte-engranaje.jpg" alt="Corte mecánico A-A de un engranaje recto montado sobre eje escalonado" />
+              <span class="plate-badge">Piezas Mecánicas / Cortes</span>
+            </div>
+            <div class="plate-body">
+              <h3>Engranaje y Eje — Sección A-A</h3>
+              <p>Rayado a 45°, chavetero normalizado y tolerancias ISO para ajuste eje-agujero.</p>
+              <div class="plate-meta">
+                <span>ESC. 1:1 // ISO 286</span>
+                <button class="pill-btn" type="button" data-open-plate>Ver ficha</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Lámina 5 -->
+          <article class="tech-card plate-card"
+            data-category="isometrico"
+            data-label="Perspectiva Isométrica"
+            data-title="Bloque Escalonado con Líneas de Construcción"
+            data-desc="Lámina didáctica sobre ejes isométricos a 30° mostrando la jerarquía de grosores entre aristas finales y líneas auxiliares de proyección."
+            data-system="Axonometría Isométrica"
+            data-scale="1:1 (mm)"
+            data-norm="UNE-EN ISO 5456"
+            data-tools="Escuadra / Cartabón / CAD">
+            <div class="plate-thumb">
+              <img src="assets/img/gal-isometrico-cubo.jpg" alt="Proyección isométrica didáctica de bloque escalonado con ejes X Y Z" />
+              <span class="plate-badge">Perspectiva Isométrica</span>
+            </div>
+            <div class="plate-body">
+              <h3>Bloque Geométrico Isométrico</h3>
+              <p>Construcción paso a paso sobre ejes X, Y, Z con trazos auxiliares discontinuos.</p>
+              <div class="plate-meta">
+                <span>ESC. 1:1 // DIDÁCTICA</span>
+                <button class="pill-btn" type="button" data-open-plate>Ver ficha</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Lámina 6 -->
+          <article class="tech-card plate-card"
+            data-category="arquitectura"
+            data-label="Planos Arquitectónicos"
+            data-title="Alzado y Sección — Pabellón Contemporáneo"
+            data-desc="Alzado constructivo vectorial con cotas de altura (+0.00, +3.50, +7.00 m), ejes estructurales A–D, muros cortina y losas seccionadas."
+            data-system="Alzado y Sección Vertical"
+            data-scale="1:100 (m)"
+            data-norm="ISO 128"
+            data-tools="Revit / ArchiCAD / SVG">
+            <div class="plate-thumb">
+              <img src="assets/img/gal-fachada-edificio.svg" alt="Alzado y sección arquitectónica vectorial de un pabellón contemporáneo con cotas de nivel" />
+              <span class="plate-badge">Planos Arquitectónicos</span>
+            </div>
+            <div class="plate-body">
+              <h3>Alzado de Pabellón Contemporáneo</h3>
+              <p>Niveles de forjado, ejes de pilares y envolvente acristalada en formato vectorial.</p>
+              <div class="plate-meta">
+                <span>ESC. 1:100 // SVG</span>
+                <button class="pill-btn" type="button" data-open-plate>Ver ficha</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Lightbox de Ficha Técnica -->
+  <div id="plateModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button id="modalClose" class="modal-close" type="button" aria-label="Cerrar ficha técnica">&times;</button>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-info">
+        <span id="modalCategory" class="tech-eyebrow" style="margin-bottom:0.25rem;">Categoría</span>
+        <h2 id="modalTitle" style="margin:0; font-family:var(--font-display); font-size:1.45rem;">Título</h2>
+        <p id="modalDesc" style="margin:0; font-size:0.94rem; color:var(--text-secondary);">Descripción</p>
+
+        <table class="spec-table" aria-label="Especificaciones técnicas de la lámina">
+          <tbody>
+            <tr><td>Sistema</td><td id="modalSystem"></td></tr>
+            <tr><td>Escala</td><td id="modalScale"></td></tr>
+            <tr><td>Norma</td><td id="modalNorm"></td></tr>
+            <tr><td>Herramientas</td><td id="modalTools"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-title">DibujoTécnico // Portal Educativo</h4>
+          <p style="margin:0; font-size:0.9rem; color:var(--text-secondary);">
+            Recurso didáctico dedicado al estudio del lenguaje gráfico normalizado, su evolución histórica en el arte y su impacto en la ingeniería contemporánea.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-title">Mapa del Sitio</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home — Fundamentos</a></li>
+            <li><a href="galeria.html">Galería de Láminas</a></li>
+            <li><a href="historia.html">Historia del Arte</a></li>
+            <li><a href="aplicaciones.html">Aplicaciones Técnicas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Glosario Rápido de Normas</h4>
+          <div class="glossary-mini">
+            <div><strong>ISO 128:</strong> Principios generales de representación (líneas, vistas y cortes).</div>
+            <div><strong>ISO 129:</strong> Reglas de acotación y tolerancias dimensionales.</div>
+            <div><strong>DIN 476 / ISO 216:</strong> Serie normalizada de formatos de papel (A0–A4).</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>PROYECTO EDUCATIVO // DIBUJO TÉCNICO</span>
+        <span>GALERÍA NORMALIZADA // 6 LÁMINAS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

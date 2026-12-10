@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplicaciones del Dibujo Técnico — Dibujo Técnico</title>
+  <meta name="description" content="Aplicaciones prácticas del dibujo técnico en arquitectura, ingeniería mecánica, ingeniería civil, diseño industrial y electrónica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="3 20 21 20 3 4 3 20"/>
+            <polygon points="7 16 13 16 7 10 7 16"/>
+          </svg>
+        </span>
+        <span>DibujoTécnico</span>
+        <span class="brand-tag">ISO 128</span>
+      </a>
+
+      <nav aria-label="Menú principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="historia.html">Historia del Arte</a></li>
+          <li><a href="aplicaciones.html" class="active">Aplicaciones</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Cambiar a modo Blueprint">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <path d="M3 9h18M9 21V9"/>
+          </svg>
+          <span class="theme-label">Blueprint</span>
+        </button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Abrir menú">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Aplicaciones</span>
+        </div>
+        <span class="tech-eyebrow">03 // Campos Profesionales</span>
+        <h1>Aplicaciones del Dibujo Técnico</h1>
+        <p>
+          Cada industria adapta las normas gráficas a sus necesidades: desde planos de cimentación hasta placas de circuito impreso microscópicas. Selecciona una disciplina para explorar sus entregables y herramientas.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Visor Interactivo por Disciplina -->
+        <div class="apps-tabs" role="tablist" aria-label="Disciplinas de aplicación">
+          <button class="pill-btn active" type="button" data-app-tab="arquitectura">Arquitectura y Construcción</button>
+          <button class="pill-btn" type="button" data-app-tab="mecanica">Ingeniería Mecánica</button>
+          <button class="pill-btn" type="button" data-app-tab="civil">Ingeniería Civil y Topografía</button>
+          <button class="pill-btn" type="button" data-app-tab="industrial">Diseño Industrial y Producto</button>
+          <button class="pill-btn" type="button" data-app-tab="electronica">Electricidad y Electrónica</button>
+        </div>
+
+        <!-- Panel 1: Arquitectura -->
+        <article class="tech-card app-showcase" data-app-panel="arquitectura">
+          <div>
+            <span class="tech-eyebrow">Campo 01 // Edificación &amp; BIM</span>
+            <h2 style="margin:0 0 0.75rem; font-family:var(--font-display);">Arquitectura y Construcción</h2>
+            <p style="margin:0 0 1rem; color:var(--text-secondary);">
+              Traduce el diseño espacial en documentos ejecutivos que guían la obra: desde la excavación y cimentación hasta acabados, carpintería e instalaciones hidráulicas o eléctricas.
+            </p>
+            <ul class="app-deliverables">
+              <li><strong>Entregables clave:</strong> Planos de planta acotados, alzados, secciones constructivas y detalles de nodos estructurales.</li>
+              <li><strong>Escalas habituales:</strong> 1:100, 1:50 (plantas) y 1:20 / 1:5 (detalles).</li>
+            </ul>
+            <div class="tools-row">
+              <span class="tool-pill">AutoCAD</span>
+              <span class="tool-pill">Autodesk Revit (BIM)</span>
+              <span class="tool-pill">ArchiCAD</span>
+              <span class="tool-pill">SketchUp LayOut</span>
+            </div>
+          </div>
+          <div class="app-showcase-media">
+            <img src="assets/img/app-arquitectura-bim.svg" alt="Comparativa de plano arquitectónico 2D CAD y modelo BIM 3D" />
+          </div>
+        </article>
+
+        <!-- Panel 2: Mecánica -->
+        <article class="tech-card app-showcase" data-app-panel="mecanica" style="display:none;">
+          <div>
+            <span class="tech-eyebrow">Campo 02 // Manufactura &amp; GD&amp;T</span>
+            <h2 style="margin:0 0 0.75rem; font-family:var(--font-display);">Ingeniería Mecánica e Industrial</h2>
+            <p style="margin:0 0 1rem; color:var(--text-secondary);">
+              Describe piezas metálicas o poliméricas, mecanismos, engranajes y ensamblajes con tolerancias dimensionales y geométricas precisas para su fabricación mediante CNC, torneado o fundición.
+            </p>
+            <ul class="app-deliverables">
+              <li><strong>Entregables clave:</strong> Planos de despiece, cortes A-A, listas de materiales (BOM) y tolerancias ISO 286.</li>
+              <li><strong>Escalas habituales:</strong> 1:1 (natural), 2:1 (ampliación) y 1:2 / 1:5.</li>
+            </ul>
+            <div class="tools-row">
+              <span class="tool-pill">SolidWorks</span>
+              <span class="tool-pill">Autodesk Inventor</span>
+              <span class="tool-pill">CATIA</span>
+              <span class="tool-pill">Fusion 360</span>
+            </div>
+          </div>
+          <div class="app-showcase-media">
+            <img src="assets/img/gal-corte-engranaje.jpg" alt="Plano de corte mecánico de engranaje recto y eje escalonado con tolerancias" />
+          </div>
+        </article>
+
+        <!-- Panel 3: Civil y Topografía -->
+        <article class="tech-card app-showcase" data-app-panel="civil" style="display:none;">
+          <div>
+            <span class="tech-eyebrow">Campo 03 // Infraestructura &amp; Terreno</span>
+            <h2 style="margin:0 0 0.75rem; font-family:var(--font-display);">Ingeniería Civil y Topografía</h2>
+            <p style="margin:0 0 1rem; color:var(--text-secondary);">
+              Representa el relieve terrestre mediante planos acotados y curvas de nivel, sirviendo de base para diseñar carreteras, puentes, presas, túneles y redes urbanas de saneamiento.
+            </p>
+            <ul class="app-deliverables">
+              <li><strong>Entregables clave:</strong> Mapas topográficos con curvas de nivel, perfiles longitudinales, secciones transversales y cálculo de movimiento de tierras.</li>
+              <li><strong>Escalas habituales:</strong> 1:500, 1:1000, 1:5000.</li>
+            </ul>
+            <div class="tools-row">
+              <span class="tool-pill">Autodesk Civil 3D</span>
+              <span class="tool-pill">QGIS</span>
+              <span class="tool-pill">Bentley OpenRoads</span>
+            </div>
+          </div>
+          <div class="app-showcase-media">
+            <img src="assets/img/app-topografia-curvas.svg" alt="Plano topográfico con curvas de nivel, cotas de altitud y trazado vial" />
+          </div>
+        </article>
+
+        <!-- Panel 4: Diseño Industrial -->
+        <article class="tech-card app-showcase" data-app-panel="industrial" style="display:none;">
+          <div>
+            <span class="tech-eyebrow">Campo 04 // Ergonomía &amp; Prototipado</span>
+            <h2 style="margin:0 0 0.75rem; font-family:var(--font-display);">Diseño Industrial y de Producto</h2>
+            <p style="margin:0 0 1rem; color:var(--text-secondary);">
+              Combina el boceto conceptual y la axonometría con planos técnicos exactos para desarrollar electrodomésticos, mobiliario, envases, calzado y carcasas listas para impresión 3D o moldeo por inyección.
+            </p>
+            <ul class="app-deliverables">
+              <li><strong>Entregables clave:</strong> Vistas ortogonales de envolvente, despieces explosionados, secciones ergonómicas y especificaciones de acabado superficial.</li>
+              <li><strong>Escalas habituales:</strong> 1:1, 1:2, 1:5.</li>
+            </ul>
+            <div class="tools-row">
+              <span class="tool-pill">Rhinoceros 3D</span>
+              <span class="tool-pill">SolidWorks</span>
+              <span class="tool-pill">Blender / KeyShot</span>
+              <span class="tool-pill">Alias</span>
+            </div>
+          </div>
+          <div class="app-showcase-media">
+            <img src="assets/img/gal-isometrico-cubo.jpg" alt="Proyección axonométrica isométrica utilizada en diseño volumétrico de producto" />
+          </div>
+        </article>
+
+        <!-- Panel 5: Electricidad y Electrónica -->
+        <article class="tech-card app-showcase" data-app-panel="electronica" style="display:none;">
+          <div>
+            <span class="tech-eyebrow">Campo 05 // Circuitos &amp; PCB</span>
+            <h2 style="margin:0 0 0.75rem; font-family:var(--font-display);">Electricidad y Electrónica</h2>
+            <p style="margin:0 0 1rem; color:var(--text-secondary);">
+              Utiliza simbología normalizada (IEC 60617) en lugar de proporciones físicas reales para documentar instalaciones eléctricas, cuadros de control industrial y placas de circuito impreso (PCB).
+            </p>
+            <ul class="app-deliverables">
+              <li><strong>Entregables clave:</strong> Esquemas unifilares y multifilares, diagramas de cableado, ruteo multicapa PCB y archivos Gerber de fabricación.</li>
+              <li><strong>Normativa clave:</strong> IEC 60617 / IEEE Std 315.</li>
+            </ul>
+            <div class="tools-row">
+              <span class="tool-pill">KiCad</span>
+              <span class="tool-pill">Altium Designer</span>
+              <span class="tool-pill">AutoCAD Electrical</span>
+              <span class="tool-pill">EPLAN</span>
+            </div>
+          </div>
+          <div class="app-showcase-media">
+            <img src="assets/img/app-electronica-pcb.svg" alt="Esquema electrónico y diseño de pistas de cobre sobre placa de circuito impreso PCB" />
+          </div>
+        </article>
+
+        <!-- Resumen rápido en tarjetas de todas las especialidades -->
+        <div class="section-header" style="margin-top:4rem;">
+          <span class="tech-eyebrow">04 // Matriz Comparativa</span>
+          <h2>Resumen por especialidad</h2>
+          <p>Vista rápida de entregables y estándares para consultar cada rama en un vistazo.</p>
+        </div>
+
+        <div class="apps-grid">
+          <div class="tech-card app-card">
+            <span class="era-year">01 // EDIFICACIÓN</span>
+            <h3>Arquitectura y Urbanismo</h3>
+            <p style="margin:0; color:var(--text-secondary); font-size:0.93rem;">
+              Documentación gráfica de espacios habitables, estructura portante, instalaciones y normativa urbanística.
+            </p>
+            <ul class="app-deliverables">
+              <li>Planos de emplazamiento, plantas, alzados y secciones.</li>
+              <li>Coordinación multidisciplinar en modelos BIM.</li>
+            </ul>
+          </div>
+
+          <div class="tech-card app-card">
+            <span class="era-year">02 // FABRICACIÓN</span>
+            <h3>Mecánica e Industria</h3>
+            <p style="margin:0; color:var(--text-secondary); font-size:0.93rem;">
+              Representación exacta de componentes móviles, motores, moldes y sistemas de transmisión de potencia.
+            </p>
+            <ul class="app-deliverables">
+              <li>Cortes parciales, totales, roturas y acabados superficiales.</li>
+              <li>Ajustes mecánicos y tolerancias geométricas (GD&amp;T).</li>
+            </ul>
+          </div>
+
+          <div class="tech-card app-card">
+            <span class="era-year">03 // INFRAESTRUCTURA</span>
+            <h3>Topografía e Ingeniería Civil</h3>
+            <p style="margin:0; color:var(--text-secondary); font-size:0.93rem;">
+              Modelado planimétrico y altimétrico del terreno para grandes obras públicas y redes de transporte.
+            </p>
+            <ul class="app-deliverables">
+              <li>Curvas de nivel, rasantes viales y perfiles de terreno.</li>
+              <li>Replanteo georreferenciado mediante coordenadas UTM.</li>
+            </ul>
+          </div>
+
+          <div class="tech-card app-card">
+            <span class="era-year">04 // SISTEMAS &amp; PRODUCTO</span>
+            <h3>Diseño Industrial y Electrónica</h3>
+            <p style="margin:0; color:var(--text-secondary); font-size:0.93rem;">
+              Desde la geometría ergonómica de consumo hasta la lógica de conexión de circuitos electrónicos.
+            </p>
+            <ul class="app-deliverables">
+              <li>Vistas explosionadas de montaje y manuales técnicos.</li>
+              <li>Esquemáticos IEC y diseño de pistas PCB multicapa.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-title">DibujoTécnico // Portal Educativo</h4>
+          <p style="margin:0; font-size:0.9rem; color:var(--text-secondary);">
+            Recurso didáctico dedicado al estudio del lenguaje gráfico normalizado, su evolución histórica en el arte y su impacto en la ingeniería contemporánea.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-title">Mapa del Sitio</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home — Fundamentos</a></li>
+            <li><a href="galeria.html">Galería de Láminas</a></li>
+            <li><a href="historia.html">Historia del Arte</a></li>
+            <li><a href="aplicaciones.html">Aplicaciones Técnicas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Glosario Rápido de Normas</h4>
+          <div class="glossary-mini">
+            <div><strong>ISO 128:</strong> Principios generales de representación (líneas, vistas y cortes).</div>
+            <div><strong>ISO 129:</strong> Reglas de acotación y tolerancias dimensionales.</div>
+            <div><strong>DIN 476 / ISO 216:</strong> Serie normalizada de formatos de papel (A0–A4).</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>PROYECTO EDUCATIVO // DIBUJO TÉCNICO</span>
+        <span>APLICACIONES MULTIDISCIPLINARES // 5 RAMAS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

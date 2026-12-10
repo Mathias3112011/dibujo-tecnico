@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <pattern id="pcbgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#0f3460" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#061428"/>
+  <rect width="800" height="500" fill="url(#pcbgrid)"/>
+  <rect x="20" y="20" width="760" height="460" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+
+  <!-- Chip central IC (Microcontrolador) -->
+  <rect x="330" y="170" width="140" height="140" rx="6" fill="#0d2547" stroke="#22d3ee" stroke-width="2.5"/>
+  <circle cx="348" cy="188" r="5" fill="#22d3ee"/>
+  <text x="400" y="236" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#e0f2fe">MCU-32</text>
+  <text x="400" y="258" text-anchor="middle" font-family="monospace" font-size="11" fill="#7dd3fc">REV 2.4</text>
+
+  <!-- Pines y pistas de cobre PCB -->
+  <g stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Pines izquierdos -->
+    <polyline points="330,195 250,195 215,160 110,160"/>
+    <polyline points="330,220 240,220 205,255 110,255"/>
+    <polyline points="330,245 260,245 225,295 110,295"/>
+    <polyline points="330,270 280,270 245,355 150,355"/>
+    <!-- Pines derechos -->
+    <polyline points="470,195 550,195 585,155 690,155"/>
+    <polyline points="470,220 560,220 595,220 690,220"/>
+    <polyline points="470,245 545,245 580,285 690,285"/>
+    <polyline points="470,270 530,270 570,355 650,355"/>
+    <!-- Pines superiores/inferiores -->
+    <polyline points="370,170 370,105 280,105"/>
+    <polyline points="430,170 430,105 520,105"/>
+    <polyline points="370,310 370,385 310,385"/>
+    <polyline points="430,310 430,385 500,385"/>
+  </g>
+
+  <!-- Pads y vías -->
+  <g fill="#061428" stroke="#22d3ee" stroke-width="2.5">
+    <circle cx="110" cy="160" r="7"/>
+    <circle cx="110" cy="255" r="7"/>
+    <circle cx="110" cy="295" r="7"/>
+    <circle cx="150" cy="355" r="7"/>
+    <circle cx="690" cy="155" r="7"/>
+    <circle cx="690" cy="220" r="7"/>
+    <circle cx="690" cy="285" r="7"/>
+    <circle cx="650" cy="355" r="7"/>
+    <circle cx="280" cy="105" r="7"/>
+    <circle cx="520" cy="105" r="7"/>
+  </g>
+
+  <!-- Símbolos esquemáticos de resistencia y condensador -->
+  <g stroke="#facc15" stroke-width="2" fill="none">
+    <rect x="135" y="148" width="44" height="24" fill="#061428"/>
+    <text x="157" y="164" text-anchor="middle" font-family="monospace" font-size="11" fill="#facc15" stroke="none">R1 10k</text>
+    <rect x="615" y="208" width="44" height="24" fill="#061428"/>
+    <text x="637" y="224" text-anchor="middle" font-family="monospace" font-size="11" fill="#facc15" stroke="none">C2 100n</text>
+  </g>
+
+  <text x="40" y="458" font-family="monospace" font-size="12" font-weight="bold" fill="#7dd3fc">ESQUEMÁTICO ELECTRÓNICO Y TRAZADO DE PLACA PCB — NORMA IEC 60617</text>
+</svg>

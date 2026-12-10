@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dibujo Técnico — Lenguaje Gráfico de la Precisión</title>
+  <meta name="description" content="Portal educativo sobre Dibujo Técnico: fundamentos, galería de láminas normalizadas, historia del arte y aplicaciones en arquitectura e ingeniería." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Navegación Principal -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="3 20 21 20 3 4 3 20"/>
+            <polygon points="7 16 13 16 7 10 7 16"/>
+          </svg>
+        </span>
+        <span>DibujoTécnico</span>
+        <span class="brand-tag">ISO 128</span>
+      </a>
+
+      <nav aria-label="Menú principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="historia.html">Historia del Arte</a></li>
+          <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Cambiar a modo Blueprint">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <path d="M3 9h18M9 21V9"/>
+          </svg>
+          <span class="theme-label">Blueprint</span>
+        </button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Abrir menú">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Principal -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="tech-eyebrow">00 // Lenguaje gráfico universal</span>
+          <h1>El arte y la ciencia de la <span>precisión gráfica</span>.</h1>
+          <p class="hero-lead">
+            El dibujo técnico traduce ideas tridimensionales en planos normalizados e inequívocos. Desde el restirador clásico hasta el modelado paramétrico CAD/BIM, conecta la geometría, la historia del arte y la ingeniería moderna.
+          </p>
+          <div class="hero-cta">
+            <a href="galeria.html" class="btn btn-primary">Explorar Galería de Láminas</a>
+            <a href="historia.html" class="btn btn-outline">Ver Historia del Arte</a>
+          </div>
+          <div class="hero-specs">
+            <div class="hero-spec-item">
+              <strong>ISO 128 / DIN</strong>
+              <span>Normas internacionales de trazado</span>
+            </div>
+            <div class="hero-spec-item">
+              <strong>3 Sistemas</strong>
+              <span>Diédrico, axonométrico y cónico</span>
+            </div>
+            <div class="hero-spec-item">
+              <strong>A0 → A4</strong>
+              <span>Formatos normalizados de papel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/img/hero-drafting.jpg" alt="Mesa de dibujo técnico con planos arquitectónicos, compás, escuadras y proyección isométrica" />
+          <div class="hero-visual-caption">
+            <span>FIG. 01 — MESA TÉCNICA &amp; PROYECCIÓN 3D</span>
+            <span>ESC. 1:1 // MM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pilares del Sitio -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="tech-eyebrow">01 // Mapa de contenidos</span>
+          <h2>Explora cada dimensión del dibujo técnico</h2>
+          <p>Accede directamente a cada módulo temático diseñado para estudiantes, arquitectos, diseñadores e ingenieros.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="tech-card pillar-card">
+            <div>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2"/>
+                  <circle cx="8.5" cy="8.5" r="1.5"/>
+                  <polyline points="21 15 16 10 5 21"/>
+                </svg>
+              </div>
+              <h3>Galería de Láminas</h3>
+              <p>Explora vistas diédricas, perspectivas isométricas, cortes mecánicos y planos arquitectónicos con ficha técnica completa.</p>
+            </div>
+            <a href="galeria.html" class="pillar-link">Ir a Galería →</a>
+          </article>
+
+          <article class="tech-card pillar-card">
+            <div>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9"/>
+                  <polyline points="12 7 12 12 15.5 14"/>
+                </svg>
+              </div>
+              <h3>Historia del Arte</h3>
+              <p>Recorre la línea de tiempo desde Vitruvio y la perspectiva renacentista de Brunelleschi hasta Gaspard Monge y la era BIM.</p>
+            </div>
+            <a href="historia.html" class="pillar-link">Ir a Historia →</a>
+          </article>
+
+          <article class="tech-card pillar-card">
+            <div>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                  <path d="M2 17l10 5 10-5"/>
+                  <path d="M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <h3>Aplicaciones Reales</h3>
+              <p>Descubre cómo se aplica en arquitectura, mecánica industrial, topografía civil, diseño de producto y electrónica PCB.</p>
+            </div>
+            <a href="aplicaciones.html" class="pillar-link">Ir a Aplicaciones →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fundamentos Interactivos -->
+    <section class="section" style="padding-top: 1rem;">
+      <div class="container">
+        <div class="section-header">
+          <span class="tech-eyebrow">02 // Fundamentos interactivos</span>
+          <h2>Formatos DIN, líneas normalizadas y escalas</h2>
+          <p>Experimenta con las reglas básicas de normalización gráfica antes de pasar al tablero o al software CAD.</p>
+        </div>
+
+        <div class="fundamentals-layout">
+          <!-- Explorador DIN A0-A4 -->
+          <div class="tech-card din-sheet-box">
+            <h3>Formatos de Papel (Serie ISO 216 / DIN)</h3>
+            <p style="margin:0; font-size:0.92rem; color:var(--text-secondary);">
+              Cada formato se obtiene doblando por la mitad el lado mayor del formato anterior, manteniendo siempre la proporción 1 : √2.
+            </p>
+            <div class="din-buttons" role="group" aria-label="Seleccionar formato DIN">
+              <button class="pill-btn active" type="button" data-din="A0">A0</button>
+              <button class="pill-btn" type="button" data-din="A1">A1</button>
+              <button class="pill-btn" type="button" data-din="A2">A2</button>
+              <button class="pill-btn" type="button" data-din="A3">A3</button>
+              <button class="pill-btn" type="button" data-din="A4">A4</button>
+            </div>
+
+            <div class="din-diagram-wrap">
+              <!-- SVG proporcional DIN A0..A4 -->
+              <svg viewBox="0 0 240 170" width="100%" aria-label="Diagrama proporcional de formatos DIN A0 a A4">
+                <rect data-din-rect="A0" x="10" y="10" width="220" height="150" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.2"/>
+                <rect data-din-rect="A1" x="10" y="10" width="110" height="150" fill="transparent" stroke="var(--svg-muted)" stroke-width="1"/>
+                <rect data-din-rect="A2" x="120" y="10" width="110" height="75" fill="transparent" stroke="var(--svg-muted)" stroke-width="1"/>
+                <rect data-din-rect="A3" x="120" y="85" width="55" height="75" fill="transparent" stroke="var(--svg-muted)" stroke-width="1"/>
+                <rect data-din-rect="A4" x="175" y="85" width="55" height="37.5" fill="transparent" stroke="var(--svg-muted)" stroke-width="1"/>
+                <text x="65" y="90" text-anchor="middle" font-family="monospace" font-size="12" fill="var(--svg-stroke)">A1</text>
+                <text x="175" y="52" text-anchor="middle" font-family="monospace" font-size="11" fill="var(--svg-stroke)">A2</text>
+                <text x="147" y="126" text-anchor="middle" font-family="monospace" font-size="10" fill="var(--svg-stroke)">A3</text>
+                <text x="202" y="108" text-anchor="middle" font-family="monospace" font-size="9" fill="var(--svg-stroke)">A4</text>
+              </svg>
+
+              <div>
+                <h4 id="dinTitle" style="margin:0 0 0.35rem; font-family:var(--font-display);">Formato A0</h4>
+                <p id="dinDims" class="mono" style="margin:0 0 0.5rem; color:var(--accent); font-weight:700; font-size:0.9rem;">841 × 1189 mm (1 m²)</p>
+                <p id="dinUse" style="margin:0; font-size:0.86rem; color:var(--text-secondary);">Planos generales de arquitectura, ingeniería civil y urbanismo.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tipos de Líneas y Calculadora de Escalas -->
+          <div class="tech-card">
+            <h3>Tipos de Líneas (ISO 128) &amp; Escalas</h3>
+            <div class="line-types-list">
+              <div class="line-row">
+                <svg width="130" height="20" viewBox="0 0 130 20">
+                  <line x1="5" y1="10" x2="125" y2="10" stroke="var(--svg-stroke)" stroke-width="3.2"/>
+                </svg>
+                <div>
+                  <strong>Continua gruesa</strong>
+                  <span>Contornos y aristas visibles del objeto.</span>
+                </div>
+              </div>
+              <div class="line-row">
+                <svg width="130" height="20" viewBox="0 0 130 20">
+                  <line x1="5" y1="10" x2="125" y2="10" stroke="var(--accent)" stroke-width="1.2"/>
+                </svg>
+                <div>
+                  <strong>Continua fina</strong>
+                  <span>Líneas de cota, auxiliares y rayados de corte.</span>
+                </div>
+              </div>
+              <div class="line-row">
+                <svg width="130" height="20" viewBox="0 0 130 20">
+                  <line x1="5" y1="10" x2="125" y2="10" stroke="var(--svg-stroke)" stroke-width="1.8" stroke-dasharray="7 5"/>
+                </svg>
+                <div>
+                  <strong>Trazos interrumpidos</strong>
+                  <span>Aristas y contornos ocultos tras la superficie.</span>
+                </div>
+              </div>
+              <div class="line-row">
+                <svg width="130" height="20" viewBox="0 0 130 20">
+                  <line x1="5" y1="10" x2="125" y2="10" stroke="var(--accent)" stroke-width="1.4" stroke-dasharray="14 4 2 4"/>
+                </svg>
+                <div>
+                  <strong>Trazo y punto fina</strong>
+                  <span>Ejes de simetría, centros de giro y circunferencias.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Calculadora de Escalas -->
+            <div class="scale-calc" aria-label="Calculadora de escalas">
+              <div class="field">
+                <label for="realMeasure">Medida real</label>
+                <input id="realMeasure" type="number" min="1" step="any" value="1200" />
+              </div>
+              <div class="field">
+                <label for="unitSelect">Unidad</label>
+                <select id="unitSelect">
+                  <option value="mm" selected>mm</option>
+                  <option value="cm">cm</option>
+                  <option value="m">m</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="scaleSelect">Escala</label>
+                <select id="scaleSelect">
+                  <option value="5:1">5:1 (Ampliación)</option>
+                  <option value="2:1">2:1 (Ampliación)</option>
+                  <option value="1:1">1:1 (Natural)</option>
+                  <option value="1:2">1:2 (Reducción)</option>
+                  <option value="1:5">1:5 (Reducción)</option>
+                  <option value="1:10">1:10 (Reducción)</option>
+                  <option value="1:20" selected>1:20 (Reducción)</option>
+                  <option value="1:50">1:50 (Reducción)</option>
+                  <option value="1:100">1:100 (Reducción)</option>
+                </select>
+              </div>
+            </div>
+            <div id="scaleResult" class="scale-result" aria-live="polite">
+              Medida en el plano: 60 mm (Escala de reducción)
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-title">DibujoTécnico // Portal Educativo</h4>
+          <p style="margin:0; font-size:0.9rem; color:var(--text-secondary);">
+            Recurso didáctico dedicado al estudio del lenguaje gráfico normalizado, su evolución histórica en el arte y su impacto en la ingeniería contemporánea.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-title">Mapa del Sitio</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home — Fundamentos</a></li>
+            <li><a href="galeria.html">Galería de Láminas</a></li>
+            <li><a href="historia.html">Historia del Arte</a></li>
+            <li><a href="aplicaciones.html">Aplicaciones Técnicas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Glosario Rápido de Normas</h4>
+          <div class="glossary-mini">
+            <div><strong>ISO 128:</strong> Principios generales de representación (líneas, vistas y cortes).</div>
+            <div><strong>ISO 129:</strong> Reglas de acotación y tolerancias dimensionales.</div>
+            <div><strong>DIN 476 / ISO 216:</strong> Serie normalizada de formatos de papel (A0–A4).</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>PROYECTO EDUCATIVO // DIBUJO TÉCNICO</span>
+        <span>SISTEMA MÉTRICO // PROYECCIÓN ISO-E &amp; ISO-A</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
